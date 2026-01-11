@@ -1,0 +1,34 @@
+[
+    {
+        "templateName": "Application Association",
+        "subject": "New candidate associated for ${Job Openings.Posting Title}",
+        "recordType": "Applications",
+        "from": "user_email",
+        "content": "<p>Hi ${Job Openings.Account Manager},</p><p>This is to bring to your notice that the candidate ${Candidates.First Name} ${Candidates.Last Name}, whose candidate ID is ${Candidates.Candidate ID}, has been associated with your job opening ID ${Job Openings.Job Opening ID} for the position of ${Job Openings.Posting Title}. The candidate's resume is attached for your reference.</p>",
+        "storeUnder": "Public Email Templates"
+    },
+    {
+        "templateName": "Archived Application - Application",
+        "subject": "Update on your application to ${Organization.Organization Name}",
+        "recordType": "Applications",
+        "from": "user_email",
+        "content": "<p>Dear ${Candidates.First Name},</p><p>Thank you for your interest in the ${Job Openings.Posting Title} position at ${Organization.Organization Name}.</p><p>We have received your application. However, at this time we have decided to archive your application for future consideration.</p>",
+        "storeUnder": "Public Email Templates"
+    },
+    {
+        "templateName": "Cancel Interview Notification - Candidate",
+        "subject": "Cancelling interview for ${Job Openings.Posting Title} position",
+        "recordType": "Interviews",
+        "from": "user_email",
+        "content": "<p>Hi ${Candidates.First Name},</p><p>We are writing to inform you that the interview scheduled for ${Interviews.From} has been cancelled.</p>",
+        "storeUnder": "Public Email Templates"
+    },
+    {
+        "templateName": "Hired Application - Application",
+        "subject": "Your application to ${Organization.Organization Name} is shortlisted",
+        "recordType": "Applications",
+        "from": "user_email",
+        "content": "<p>Congratulations ${Candidates.First Name}!</p><p>Your application for ${Job Openings.Posting Title} has been shortlisted.</p>",
+        "storeUnder": "Public Email Templates"
+    }
+]
